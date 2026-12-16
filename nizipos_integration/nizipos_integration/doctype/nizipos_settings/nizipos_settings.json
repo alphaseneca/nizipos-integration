@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "creation": "2026-11-24 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "connector_section",
+  "connector_url",
+  "api_key",
+  "device_section",
+  "volume",
+  "column_break_device",
+  "brightness",
+  "screentime",
+  "texts_section",
+  "qr_text",
+  "paid_text",
+  "column_break_texts",
+  "failed_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "connector_section",
+   "fieldtype": "Section Break",
+   "label": "Connector",
+   "depends_on": "enabled"
+  },
+  {
+   "fieldname": "connector_url",
+   "fieldtype": "Data",
+   "label": "Connector URL",
+   "options": "URL",
+   "default": "http://127.0.0.1:9121",
+   "mandatory_depends_on": "enabled"
+  },
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "Integration Key",
+   "mandatory_depends_on": "enabled"
+  },
+  {
+   "fieldname": "device_section",
+   "fieldtype": "Section Break",
+   "label": "Device Controls",
+   "depends_on": "enabled"
+  },
+  {
+   "fieldname": "volume",
+   "fieldtype": "Int",
+   "label": "Volume (0-100)",
+   "default": "80"
+  },
+  {
+   "fieldname": "column_break_device",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "brightness",
+   "fieldtype": "Int",
+   "label": "Brightness (0-100)",
+   "default": "100"
+  },
+  {
+   "fieldname": "screentime",
+   "fieldtype": "Int",
+   "label": "Screen Timeout (Seconds)",
+   "default": "300"
+  },
+  {
+   "fieldname": "texts_section",
+   "fieldtype": "Section Break",
+   "label": "Display Texts",
+   "depends_on": "enabled"
+  },
+  {
+   "fieldname": "qr_text",
+   "fieldtype": "Data",
+   "label": "Below the QR",
+   "default": "SCAN TO PAY",
+   "length": 40
+  },
+  {
+   "fieldname": "paid_text",
+   "fieldtype": "Data",
+   "label": "Paid",
+   "default": "Payment successful",
+   "length": 40
+  },
+  {
+   "fieldname": "column_break_texts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "failed_text",
+   "fieldtype": "Data",
+   "label": "Not Paid",
+   "default": "Payment not completed",
+   "length": 40
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-24 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "NiziPOS Integration",
+ "name": "NiziPOS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
