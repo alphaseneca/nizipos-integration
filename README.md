@@ -52,6 +52,13 @@ local loopback Nizi POS Connector service.
 
 - Frappe and ERPNext `version-16`, Payments Integration
 
+## Install
+
+```bash
+bench get-app https://github.com/alphaseneca/nizipos-integration.git --branch main
+bench --site <site> install-app nizipos_integration
+```
+
 ## License
 
-GPL-3.0-only
+GNU General Public License v3.0. See [license.txt](license.txt).
