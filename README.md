@@ -4,6 +4,10 @@ Shows dynamic QR payments on the **Nizi POS Connector** display at each counter.
 Payments themselves are initiated and confirmed by **Payments Integration**; this
 app only mirrors the UI state to the counter hardware.
 
+NiziPOS is a customer display, not a payment provider. This app takes no payments, holds no
+money and records no payment; the payment providers are Fonepay and NepalPay, in Payments
+Integration.
+
 Built from the Nizi POS Connector API specification (Method 1: Direct Integration
 with Custom Key).
 
